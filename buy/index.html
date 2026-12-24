@@ -36,7 +36,8 @@ a{color:inherit}
 
 /* hero */
 .hero{background:linear-gradient(160deg,var(--green) 0%,var(--green2) 100%);color:#fff;padding:44px 0 56px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;inset:auto -60px -90px auto;width:320px;height:320px;border:2px solid rgba(230,197,102,.25);border-radius:50%;box-shadow:0 0 0 22px rgba(230,197,102,.07),0 0 0 48px rgba(230,197,102,.05)}
+.hero .wrap{position:relative;z-index:1}
+.hero:after{pointer-events:none;content:"";position:absolute;inset:auto -60px -90px auto;width:320px;height:320px;border:2px solid rgba(230,197,102,.25);border-radius:50%;box-shadow:0 0 0 22px rgba(230,197,102,.07),0 0 0 48px rgba(230,197,102,.05)}
 .eyebrow{display:inline-block;color:var(--gold2);font-weight:600;font-size:14px;border-bottom:2px solid var(--gold);padding-bottom:2px;margin-bottom:14px}
 .hero h1{font-size:clamp(30px,7vw,48px);line-height:1.25;margin:0 0 14px;font-weight:800}
 .hero h1 span{color:var(--gold2)}
@@ -148,7 +149,7 @@ footer a{color:var(--green2)}
     <h2>ليش تتعامل معنا؟</h2>
     <div class="rule"></div>
     <ul>
-      <li><i>✓</i><span><b>متخصصون في العملات.</b> نتعامل مع العملات القديمة من خلال مؤسسة عملات تراثية ومنصة NGA للتقييم.</span></li>
+      <li><i>✓</i><span><b>متخصصون في العملات.</b> نتعامل مع العملات القديمة، ولدينا منصة NGA للتقييم والتحقق.</span></li>
       <li><i>✓</i><span><b>قابل للتحقق.</b> أي شهادة تقييم صادرة عنا تتحقق منها مباشرة في <a class="link" href="https://www.nganotes.com/">nganotes.com</a>.</span></li>
       <li><i>✓</i><span><b>تواصل مباشر.</b> تكلم صاحب العلاقة مباشرة عبر واتساب، بدون وسطاء ولا نماذج طويلة.</span></li>
     </ul>
@@ -205,3 +206,4 @@ footer a{color:var(--green2)}
 
 </body>
 </html>
+
