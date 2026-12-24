@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نشتري العملات القديمة | NGA</title>
+<meta name="description" content="نشتري العملات الورقية والمعدنية القديمة. أرسل صور قطعتك عبر واتساب واحصل على عرض.">
+<meta property="og:title" content="نشتري العملات القديمة | NGA">
+<meta property="og:description" content="أرسل صور قطعتك عبر واتساب واحصل على عرض من متخصصين.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.nganotes.com/buy">
+<meta property="og:image" content="https://www.nganotes.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0a3d2b; --green2:#0f5a40; --gold:#c69c3a; --gold2:#e6c566;
+  --cream:#fbf7ed; --ink:#18221d; --muted:#5b6b62; --line:#e4dcc6; --card:#ffffff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;padding-bottom:84px}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+
+/* top bar */
+.top{background:var(--green);border-bottom:3px solid var(--gold)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.badge{width:44px;height:44px;border-radius:12px;background:linear-gradient(145deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:17px;color:#06281d;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.brand b{display:block;color:var(--gold2);font-family:Georgia,serif;font-size:19px;letter-spacing:1px;line-height:1.1}
+.brand small{color:#cfe6dc;font-size:11px;letter-spacing:.5px}
+.top a.verify{color:var(--gold2);font-size:13px;font-weight:600;text-decoration:none;border:1px solid rgba(230,197,102,.5);padding:6px 12px;border-radius:999px;white-space:nowrap}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--green) 0%,var(--green2) 100%);color:#fff;padding:44px 0 56px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -60px -90px auto;width:320px;height:320px;border:2px solid rgba(230,197,102,.25);border-radius:50%;box-shadow:0 0 0 22px rgba(230,197,102,.07),0 0 0 48px rgba(230,197,102,.05)}
+.eyebrow{display:inline-block;color:var(--gold2);font-weight:600;font-size:14px;border-bottom:2px solid var(--gold);padding-bottom:2px;margin-bottom:14px}
+.hero h1{font-size:clamp(30px,7vw,48px);line-height:1.25;margin:0 0 14px;font-weight:800}
+.hero h1 span{color:var(--gold2)}
+.hero p{font-size:clamp(16px,3.6vw,19px);color:#e5f1ea;max-width:34em;margin:0 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#25a762;color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding:15px 28px;border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:transform .15s,background .15s}
+.btn:hover{background:#1f8f54;transform:translateY(-2px)}
+.btn svg{width:24px;height:24px;fill:#fff;flex:none}
+.hero .note{display:block;margin-top:12px;font-size:13px;color:#b9d6c7}
+
+/* sections */
+section{padding:46px 0}
+h2{font-size:clamp(24px,5vw,32px);margin:0 0 6px;color:var(--green);font-weight:800}
+.sub{color:var(--muted);margin:0 0 26px}
+.rule{width:56px;height:3px;background:var(--gold);border-radius:2px;margin:10px 0 18px}
+
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(10,61,43,.05)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:linear-gradient(145deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:12px}
+.card h3{margin:0 0 4px;font-size:18px;color:var(--green)}
+.card p{margin:0;color:var(--muted);font-size:15px}
+
+.steps{counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.step{position:relative;background:var(--green);color:#fff;border-radius:16px;padding:22px 20px 20px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-14px;right:18px;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#06281d;font-weight:800;display:flex;align-items:center;justify-content:center;border:3px solid var(--cream)}
+.step h3{margin:6px 0 4px;font-size:18px;color:var(--gold2)}
+.step p{margin:0;font-size:15px;color:#d8eadf}
+
+.trust{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.trust li{display:flex;gap:12px;align-items:flex-start}
+.trust li i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--green);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:15px;margin-top:2px}
+.trust a.link{color:var(--green2);font-weight:700}
+
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0}
+summary{cursor:pointer;list-style:none;padding:16px 18px;font-weight:700;color:var(--green);display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:22px;line-height:1;color:var(--gold)}
+details[open] summary:after{content:"–"}
+details p{margin:0;padding:0 18px 16px;color:var(--muted)}
+
+.cta{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;text-align:center;border-radius:22px;padding:38px 22px}
+.cta h2{color:#fff}
+.cta p{color:#d8eadf;margin:0 0 22px}
+
+footer{padding:26px 0 18px;text-align:center;color:var(--muted);font-size:13px}
+footer a{color:var(--green2)}
+
+/* sticky mobile button */
+.sticky{position:fixed;inset:auto 0 0 0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,247,237,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.sticky .btn{width:100%;font-size:17px;padding:14px 18px;box-shadow:0 4px 14px rgba(37,167,98,.4)}
+@media(min-width:760px){.sticky{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://www.nganotes.com/" aria-label="NGA">
+      <span class="badge">NGA</span>
+      <span><b>NGA</b><small>Numismatic Grading Agency</small></span>
+    </a>
+    <a class="verify" href="https://www.nganotes.com/">التحقق من شهادة</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">شراء مباشر</span>
+    <h1>نشتري <span>العملات القديمة</span><br>الورقية والمعدنية</h1>
+    <p>عندك عملات قديمة أو مجموعة موروثة؟ أرسل لنا صورها عبر واتساب ونرد عليك بعرض بعد الاطلاع على حالتها وندرتها.</p>
+    <a class="btn" id="wa-main" href="https://wa.me/Aaljmaan?s=p" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.9.9-3-.2-.3a8.1 8.1 0 1 1 6.8 3.7Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.4-.7-2.4-1.3-3.3-2.9-.2-.3.2-.3.7-1.1.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.600 4 1.700.7 2.300.8 3.200.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.2-.2-.5-.3Z"/></svg>
+      تواصل معنا عبر واتساب
+    </a>
+    <span class="note">ردّنا يكون بعد الاطلاع على الصور</span>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>وش نشتري؟</h2>
+    <div class="rule"></div>
+    <p class="sub">نهتم بالقطع القديمة بمختلف حالاتها، من المحفوظة إلى المستعملة.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">💵</div><h3>العملات الورقية</h3><p>أوراق نقدية قديمة، وإصدارات تاريخية، وأرقام السيريال المميزة.</p></div>
+      <div class="card"><div class="ic">🪙</div><h3>العملات المعدنية</h3><p>قطع معدنية قديمة، فضية ونحاسية وغيرها، مفردة أو بالجملة.</p></div>
+      <div class="card"><div class="ic">📚</div><h3>المجموعات</h3><p>مجموعات موروثة أو ألبومات كاملة. أرسل صورة عامة لها ونرتب التفاصيل.</p></div>
+      <div class="card"><div class="ic">🏷️</div><h3>القطع المقيّمة</h3><p>القطع الحاصلة على تقييم من جهات التقييم المعروفة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <h2>كيف تبيع قطعتك؟</h2>
+    <div class="rule"></div>
+    <p class="sub">ثلاث خطوات بسيطة، بدون التزام.</p>
+    <div class="steps">
+      <div class="step"><h3>صوّر القطعة</h3><p>صورة واضحة للوجه والظهر على خلفية سادة، وبإضاءة جيدة.</p></div>
+      <div class="step"><h3>أرسلها لنا</h3><p>أرسل الصور عبر واتساب مع أي معلومة تعرفها عن القطعة.</p></div>
+      <div class="step"><h3>استلم العرض</h3><p>نرد عليك بعرض بعد مراجعة الحالة والندرة، وتقرر بدون ضغط.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap">
+    <h2>ليش تتعامل معنا؟</h2>
+    <div class="rule"></div>
+    <ul>
+      <li><i>✓</i><span><b>متخصصون في العملات.</b> نتعامل مع العملات القديمة من خلال مؤسسة عملات تراثية ومنصة NGA للتقييم.</span></li>
+      <li><i>✓</i><span><b>قابل للتحقق.</b> أي شهادة تقييم صادرة عنا تتحقق منها مباشرة في <a class="link" href="https://www.nganotes.com/">nganotes.com</a>.</span></li>
+      <li><i>✓</i><span><b>تواصل مباشر.</b> تكلم صاحب العلاقة مباشرة عبر واتساب، بدون وسطاء ولا نماذج طويلة.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>أسئلة شائعة</h2>
+    <div class="rule"></div>
+    <details>
+      <summary>هل لازم أرسل القطعة قبل ما أعرف السعر؟</summary>
+      <p>لا. ابدأ بإرسال الصور عبر واتساب، ونرد عليك بعد مراجعتها.</p>
+    </details>
+    <details>
+      <summary>وش يحدد السعر؟</summary>
+      <p>يعتمد على نوع القطعة وحالتها وندرتها والطلب عليها، ولذلك لا نعطي أسعارًا ثابتة قبل الاطلاع عليها.</p>
+    </details>
+    <details>
+      <summary>كيف يتم الدفع والاستلام؟</summary>
+      <p>نتفق عليهما بعد الاتفاق على السعر، وتتم الترتيبات بشكل مباشر معك.</p>
+    </details>
+    <details>
+      <summary>عندي كمية كبيرة، هل تقبلونها؟</summary>
+      <p>نعم، أرسل صورة عامة للكمية ومعلومة تقريبية عن عددها، ونرتب معك الخطوة التالية.</p>
+    </details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>جاهز تعرف قيمة قطعتك؟</h2>
+      <p>أرسل الصور الحين، والرد يكون بعد مراجعتها.</p>
+      <a class="btn" href="https://wa.me/Aaljmaan?s=p" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.9.9-3-.2-.3a8.1 8.1 0 1 1 6.8 3.7Z"/></svg>
+        أرسل صور قطعتك
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 NGA — Numismatic Grading Agency · <a href="https://www.nganotes.com/">nganotes.com</a></div>
+</footer>
+
+<div class="sticky">
+  <a class="btn" href="https://wa.me/Aaljmaan?s=p" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.9.9-3-.2-.3a8.1 8.1 0 1 1 6.8 3.7Z"/></svg>
+    أرسل صور قطعتك على واتساب
+  </a>
+</div>
+
+</body>
+</html>
